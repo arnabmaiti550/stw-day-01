@@ -46,7 +46,7 @@ const obj={
         first:"Arnab",
         last:"Maiti"
     },
-    age: 23,
+    age: 26,
     isStudent: true
 }
 
