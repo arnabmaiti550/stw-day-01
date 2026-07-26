@@ -1,0 +1,14 @@
+h1{
+    color: blue;
+    text-decoration: underline;
+    text-align:center;
+}
+
+
+.intro {
+    color: red;
+    text-align: center;
+    background: #a1eca1;
+    padding: 10px;
+    font-weight: bold;
+}
