@@ -46,11 +46,11 @@ const obj={
         first:"Arnab",
         last:"Maiti"
     },
-    age: 25,
+    age: 26,
     school:"XYZ School",
     isStudent: true
 }
-
+//New comment
 console.log(typeof obj == typeof arr)
 
 const abc=null;
