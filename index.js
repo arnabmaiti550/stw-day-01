@@ -47,6 +47,7 @@ const obj={
         last:"Maiti"
     },
     age: 26,
+    school:"XYZ School",
     isStudent: true
 }
 //New comment
